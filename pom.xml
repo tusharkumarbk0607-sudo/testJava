@@ -13,10 +13,10 @@
         <junit.version>5.10.2</junit.version>
          <maven.compiler.source>17</maven.compiler.source>
          <maven.compiler.target>17</maven.compiler.target>
+<sonar.projectKey>simple-calculator</sonar.projectKey>
+<sonar.projectName>Simple Calculator</sonar.projectName>
+<sonar.host.url>http://localhost:9000</sonar.host.url>
 
-         <sonar.projectKey>simple-calculator1</sonar.projectKey>
-         <sonar.projectName>Simple Calculator</sonar.projectName>
-         <sonar.host.url>http://localhost:9000</sonar.host.url>
           <sonar.token>${env.SONAR_TOKEN}</sonar.token>
     </properties>
 
